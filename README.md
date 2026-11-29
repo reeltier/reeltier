@@ -73,7 +73,7 @@ The script is about 40 lines and you can [read it first](https://reeltier.com/in
 
 ## Support
 
-Questions and ideas: [Discussions](https://github.com/reeltier/reeltier/discussions). Bugs: open an [issue](https://github.com/reeltier/reeltier/issues). Or write to info@reeltier.com.
+Questions and ideas: the [ReelTier Discord](https://discord.gg/7chsbAAzsT) or [Discussions](https://github.com/reeltier/reeltier/discussions). Bugs: open an [issue](https://github.com/reeltier/reeltier/issues). Or write to info@reeltier.com.
 
 ## License
 
