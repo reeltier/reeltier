@@ -1,0 +1,39 @@
+name: Docker image
+
+# Publishes the ReelTier image to ghcr.io/reeltier/reeltier from the image attached to a release
+# (reeltier-docker-<version>.tar.gz, built and checked before the release is published).
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version without the v (for example 1.0.4)"
+        required: true
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the version
+        env:
+          VERSION: ${{ inputs.version }}
+        run: echo "$VERSION" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'
+      - name: Download the image from the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: gh release download "v$VERSION" -R "$GITHUB_REPOSITORY" -p "reeltier-docker-$VERSION.tar.gz"
+      - name: Load, tag and push
+        env:
+          VERSION: ${{ inputs.version }}
+          TOKEN: ${{ github.token }}
+        run: |
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker load -i "reeltier-docker-$VERSION.tar.gz"
+          for tag in "$VERSION" latest; do
+            docker tag "reeltier:$VERSION" "ghcr.io/reeltier/reeltier:$tag"
+            docker push "ghcr.io/reeltier/reeltier:$tag"
+          done
