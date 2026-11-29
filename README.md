@@ -60,6 +60,14 @@ Get-FileHash .\ReelTier-Setup.exe -Algorithm SHA256
 
 must print the same value. The app updater checks the same hash before installing an update.
 
+Prefer not to click through the warning? Install from PowerShell with one line. It downloads the same installer, checks its SHA-256 against the published one and starts it:
+
+```powershell
+irm https://reeltier.com/install.ps1 | iex
+```
+
+The script is about 40 lines and you can [read it first](https://reeltier.com/install.ps1). More detail: [reeltier.com/install](https://reeltier.com/install).
+
 ## Support
 
 Questions and ideas: [Discussions](https://github.com/reeltier/reeltier/discussions). Bugs: open an [issue](https://github.com/reeltier/reeltier/issues). Or write to info@reeltier.com.
