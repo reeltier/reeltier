@@ -8,9 +8,9 @@ ReelTier is a free, private organizer for VR and 2D adult video collections on W
 
 **[Download for Windows](https://github.com/reeltier/reeltier/releases/latest/download/ReelTier-Setup.exe)** · [Website](https://reeltier.com) · [What's new](https://reeltier.com/changelog) · [Guide](docs/GUIDE.md) · [Guía en castellano](docs/GUIA.md)
 
-![ReelTier: a messy download name gets cleaned up, a rating files the video, and the history shows the move](docs/img/demo.gif)
+![ReelTier: a rating from the headset's browser files the video, the history shows the change, and Ctrl+Z undoes it](docs/img/demo.gif)
 
-**[Watch the 1-minute demo](https://reeltier.com/#demo)** (test collection, no explicit content, no sound)
+**[Watch the 90-second demo](https://reeltier.com/#demo)** (narrated, with subtitles; test collection, no explicit content)
 
 Comparisons: [ReelTier vs XBVR](https://reeltier.com/vs/xbvr) · [ReelTier vs Stash](https://reeltier.com/vs/stash) · [XBVR and Stash alternatives](https://reeltier.com/vs/xbvr-stash-alternatives) · [HereSphere vs DeoVR](https://reeltier.com/vs/heresphere-vs-deovr) · Guides: [a HereSphere library on Windows](https://reeltier.com/guides/heresphere-local-library) · [organize by rating](https://reeltier.com/guides/organize-vr-collection-by-rating) · [stream from your PC to Quest 3](https://reeltier.com/guides/stream-vr-videos-pc-to-quest-3)
 
@@ -36,7 +36,8 @@ _Screenshots from a test collection made of generated clips; names are invented.
 - **Statistics and Tags:** what sets your taste apart from what's expected, what raises or lowers your ratings, and how it changes over time. Every tag filters everything.
 - **Recommendations** of scenes you don't have, each with a one-line reason ("+0.8 over your average"), plus your favorites' new releases (official sites and Pornhub) and a Deals page with current studio discounts.
 - **Actress and studio pages** with the scenes you're missing.
-- **Multi-user** with roles and PIN, `.nfo` export for Plex/Jellyfin/Kodi, Stash import, watermark reading, automatic subtitles.
+- **Works with Stash:** a two-way bridge keeps ratings, markers and file moves in sync with your Stash, on this PC or on a NAS. [How](https://reeltier.com/guides/use-reeltier-with-stash)
+- **Multi-user** with roles and PIN, `.nfo` export for Plex/Jellyfin/Kodi, XBVR and Stash import, watermark reading, automatic subtitles.
 
 ## Privacy
 
@@ -49,6 +50,8 @@ Yes, with no limits and no ads. When ReelTier takes you to a studio's official s
 ## Requirements
 
 Windows 10 or 11, 64-bit. Everything it needs comes in the installer (including ffmpeg). A VR headset is optional.
+
+On a NAS or Linux (x86-64) with Docker: `ghcr.io/reeltier/reeltier`, with a ready [docker-compose.yml](https://reeltier.com/docker-compose.yml). Step by step: [ReelTier on a NAS with Docker](https://reeltier.com/guides/docker-nas).
 
 ## Is the installer safe?
 
