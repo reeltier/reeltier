@@ -32,6 +32,7 @@ _Screenshots from a test collection made of generated clips; names are invented.
 - **Rate once, everything follows.** By default each rating from 6 to 10 has its own folder and 1 to 5 goes to a trash folder you empty yourself. The scale is yours: keep from any rating, 2 to 6 folders, one per rating or grouped. Undo with Ctrl+Z.
 - **Identifies scenes by file fingerprint** against StashDB, ThePornDB and FansDB (all optional, free keys) and fills in performers, studio, date and cover.
 - **Your headset is the remote.** Native libraries for HereSphere and DeoVR with covers, previews, markers, lists and tags in sync; funscripts; DLNA for TVs, consoles and Kodi.
+- **Works with Palcena Player.** On Meta Quest, Palcena Player connects by itself over your home network: smooth 120 Hz VR, ratings and moments in sync, and the videos you download in the headset reach your PC.
 - **Duplicates:** identical files, the same scene in two qualities, and trimmed copies.
 - **Statistics and Tags:** what sets your taste apart from what's expected, what raises or lowers your ratings, and how it changes over time. Every tag filters everything.
 - **Recommendations** of scenes you don't have, each with a one-line reason ("+0.8 over your average"), plus your favorites' new releases (official sites and Pornhub) and a Deals page with current studio discounts.
